@@ -2,9 +2,9 @@
 
 # 1. Gameplay
 
-* [1.0 Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
+## [1.0 Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
 
-* 1.1 Abilities
+## 1.1 Abilities
 
   * [1.1.0 Overview](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Overview)
 
@@ -38,7 +38,7 @@
 
   * [1.1.8 Progression]()
 
-* 1.2 Gun System
+## 1.2 Gun System
 
   * [1.2.0 Overview]()
 
@@ -50,7 +50,7 @@
 
   * [1.2.4 Stealth Weapons]()
 
-* 1.3 Movement
+## 1.3 Movement
 
   * [1.3.0 Overview]()
 
@@ -58,7 +58,7 @@
 
   * [1.3.2 Extra]()
 
-* 1.4 Nanobots
+## 1.4 Nanobots
 
   * [1.4.0 Overview]()
 
@@ -70,7 +70,7 @@
 
   * [1.4.4 Spawnables]()
 
-* 1.5 Gamemodes
+## 1.5 Gamemodes
   
   * [1.5.0 Overview]()
 
@@ -78,24 +78,24 @@
 
   * [1.5.2 TDM]()
 
-* 1.6 Maps
+## 1.6 Maps
 
 # 2. Campaign
 
 # 3. Implementation
 
-* [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
+## [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
 
-* [3.1 Character]()
+## [3.1 Character]()
 
-* [3.2 Hero Character]()
+## [3.2 Hero Character]()
 
-* [3.3 Gameplay Ability System]()
+## [3.3 Gameplay Ability System]()
 
-* [3.4 Character Movement Component]()
+## [3.4 Character Movement Component]()
 
-* [3.5 Inventory Component]()
+## [3.5 Inventory Component]()
 
-* [3.6 Multiplayer Subsystem]()
+## [3.6 Multiplayer Subsystem]()
 
-* [3.7 ]()
+## [3.7 ]()
