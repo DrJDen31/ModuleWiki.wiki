@@ -6,7 +6,7 @@
 
 * 1.1 Abilities
 
-  * [1.1.0 Overview](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Character-Customization)
+  * [1.1.0 Overview](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Overview)
 
   * [1.1.1 Tactical Abilities](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.1-Tactical-Abilities)
 
