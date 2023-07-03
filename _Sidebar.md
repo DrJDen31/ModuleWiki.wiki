@@ -4,7 +4,7 @@
 
 [1.0 Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
 
-[1.1 Character Customization](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Character-Customization)
+[1.1.0 Character Customization](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Character-Customization)
 
 2. Implementation
 
