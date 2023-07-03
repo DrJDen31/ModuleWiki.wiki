@@ -1,6 +1,6 @@
 [Home](https://github.com/DrJDen31/ModuleWiki/wiki)
 
-1. Gameplay
+# 1. Gameplay
 
 * [1.0 Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
 
@@ -80,9 +80,9 @@
 
 * 1.6 Maps
 
-2. Campaign
+# 2. Campaign
 
-3. Implementation
+# 3. Implementation
 
 * [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
 
