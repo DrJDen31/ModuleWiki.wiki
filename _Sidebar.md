@@ -6,5 +6,5 @@
 
 2. Implementation
 
-[2.0 Implementation Table of Contents]()
+[2.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/2.0-Implementation-Table-of-Contents)
 
