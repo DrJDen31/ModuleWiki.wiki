@@ -4,5 +4,5 @@
 [1.0 Gameplay Table of Contents]()
 
 2 Implementation
-[2.0 Implementation Table of Contents]
+[2.0 Implementation Table of Contents]()
 
