@@ -12,49 +12,49 @@
 
     * [1.1.1.1 ]()
 
-[1.1.2 Special Abilities]()
+  * [1.1.2 Special Abilities]()
 
-[1.1.3 Ultimate Abilities]()
+  * [1.1.3 Ultimate Abilities]()
 
-[1.1.4 Passive Abilities]()
+  * [1.1.4 Passive Abilities]()
 
-[1.1.5 Perks]()
+  * [1.1.5 Perks]()
 
-[1.1.6 Stealth Abilities]()
+  * [1.1.6 Stealth Abilities]()
 
-[1.1.7 Progression]()
+  * [1.1.7 Progression]()
 
-1.2 Gun System
+* 1.2 Gun System
 
-[1.2.0 Overview]()
+  * [1.2.0 Overview]()
 
-[1.2.1 Rotation Weapons]()
+  * [1.2.1 Rotation Weapons]()
 
-[1.2.2 SWAP-X]()
+  * [1.2.2 SWAP-X]()
 
-[1.2.3 Alternate Weapons]()
+  * [1.2.3 Alternate Weapons]()
 
-[1.2.4 Stealth Weapons]()
+  * [1.2.4 Stealth Weapons]()
 
-1.3 Movement
+* 1.3 Movement
 
-[1.3.0 Overview]()
+  * [1.3.0 Overview]()
 
-[1.3.1 Default]()
+  * [1.3.1 Default]()
 
-[1.3.2 Extra]()
+  * [1.3.2 Extra]()
 
-1.4 Nanobots
+* 1.4 Nanobots
 
-[1.4.0 Overview]()
+  * [1.4.0 Overview]()
 
-[1.4.1 Drone]()
+  * [1.4.1 Drone]()
 
-[1.4.2 Mech]()
+  * [1.4.2 Mech]()
 
-[1.4.3 Vehicles]()
+  * [1.4.3 Vehicles]()
 
-[1.4.4 Spawnables]()
+  * [1.4.4 Spawnables]()
 
 2. Implementation
 
