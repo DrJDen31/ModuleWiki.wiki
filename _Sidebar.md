@@ -28,11 +28,15 @@
 
     * [1.1.5.1 ]()
 
-  * [1.1.6 Stealth Abilities]()
+  * [1.1.6 Upgrades]()
 
     * [1.1.6.1 ]()
 
-  * [1.1.7 Progression]()
+  * [1.1.7 Stealth Abilities]()
+
+    * [1.1.7.1 ]()
+
+  * [1.1.8 Progression]()
 
 * 1.2 Gun System
 
