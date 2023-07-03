@@ -70,7 +70,32 @@
 
   * [1.4.4 Spawnables]()
 
-2. Implementation
+* 1.5 Gamemodes
+  
+  * [1.5.0 Overview]()
 
-* [2.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/2.0-Implementation-Table-of-Contents)
+  * [1.5.1 Select vs Budget]()
 
+  * [1.5.2 TDM]()
+
+* 1.6 Maps
+
+2. Campaign
+
+3. Implementation
+
+* [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
+
+* [3.1 Character]()
+
+* [3.2 Hero Character]()
+
+* [3.3 Gameplay Ability System]()
+
+* [3.4 Character Movement Component]()
+
+* [3.5 Inventory Component]()
+
+* [3.6 Multiplayer Subsystem]()
+
+* [3.7 ]()
