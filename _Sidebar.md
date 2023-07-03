@@ -2,9 +2,9 @@
 
 1. Gameplay
 
-1.0 [Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
+ 1.0 [Gameplay Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/1.0-Gameplay-Table-of-Contents)
 
-1.1 Abilities
+ 1.1 Abilities
 
   * [1.1.0 Overview](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.0-Character-Customization)
 
