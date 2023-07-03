@@ -10,31 +10,31 @@
 
 ### [1.1.1 Tactical Abilities](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.1-Tactical-Abilities)
 
-  * [1.1.1.1 ]()
+* [1.1.1.1 ]()
 
 ### [1.1.2 Special Abilities]()
 
-  * [1.1.2.1 ]()
+* [1.1.2.1 ]()
 
 ### [1.1.3 Ultimate Abilities]()
 
-  * [1.1.3.1 ]()
+* [1.1.3.1 ]()
 
 ### [1.1.4 Passive Abilities]()
 
-  * [1.1.4.1 ]()
+* [1.1.4.1 ]()
 
 ### [1.1.5 Perks]()
 
-  * [1.1.5.1 ]()
+* [1.1.5.1 ]()
 
 ### [1.1.6 Upgrades]()
 
-  * [1.1.6.1 ]()
+* [1.1.6.1 ]()
 
 ### [1.1.7 Stealth Abilities]()
 
-  * [1.1.7.1 ]()
+* [1.1.7.1 ]()
 
 ### [1.1.8 Progression]()
 
