@@ -10,7 +10,29 @@
 
 ### [1.1.1 Tactical Abilities](https://github.com/DrJDen31/ModuleWiki/wiki/1.1.1-Tactical-Abilities)
 
-* [1.1.1.1 ]()
+* [1.1.1.1 Blade]()
+
+* [1.1.1.2 Flamethrower]()
+
+* [1.1.1.3 Taser]()
+
+* [1.1.1.4 Dart]()
+
+* [1.1.1.5 Poison Dart]()
+
+* [1.1.1.6 Tracking Dart]()
+
+* [1.1.1.7 Explosive Dart]()
+
+* [1.1.1.8 Ninja Stars]()
+
+* [1.1.1.9 Arm Shield]()
+
+* [1.1.1.10 Traps]()
+
+* [1.1.1.11 Laser Beam]()
+
+* [1.1.1.12 Laser Shot]()
 
 ### [1.1.2 Special Abilities]()
 
