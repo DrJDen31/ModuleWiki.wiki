@@ -108,9 +108,9 @@
 
 ## [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
 
-## [3.1 Character]()
+## [3.1 Character/Hero]()
 
-## [3.2 Hero Character]()
+## [3.2 Player Controller/State]()
 
 ## [3.3 Gameplay Ability System]()
 
@@ -120,4 +120,4 @@
 
 ## [3.6 Multiplayer Subsystem]()
 
-## [3.7 ]()
+## [3.7 Gamemodes]()
