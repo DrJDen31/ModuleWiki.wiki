@@ -1,1 +1,1 @@
-Welcome to the ModuleWiki wiki!
+Welcome to the public wiki for ModuleZero
