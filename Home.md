@@ -1,1 +1,7 @@
-Welcome to the public wiki for ModuleZero
+Welcome to the public wiki for ModuleZero!
+
+For those interested in how to play the game, check out the [Gameplay]() section. It goes into detail on every system in the game. 
+
+For those interested in single player, check out the [Campaign]() section. Building off of the gameplay section, it explains the differences between multiplayer and single player mechanics. 
+
+For those interested in how the game works, check out the [Implementation]() section. It goes into detail on how each system in the game was created with pseudocode and explanations. Also lists resources used to create each part. 
