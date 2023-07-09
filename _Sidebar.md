@@ -105,23 +105,3 @@
 # 3. Implementation
 
 ## [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
-
-## [3.1 Character/Hero]()
-
-### [3.1.0 Overview]()
-
-* [3.1.0.1 Character](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.0.1-Character)
-
-* [3.1.0.2 Hero](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.0.2-Hero)
-
-## [3.2 Player Controller/State]()
-
-## [3.3 Gameplay Ability System]()
-
-## [3.4 Character Movement Component]()
-
-## [3.5 Inventory Component]()
-
-## [3.6 Multiplayer Subsystem]()
-
-## [3.7 Gamemodes]()
