@@ -1,4 +1,4 @@
-[Home](https://github.com/DrJDen31/ModuleWiki/wiki)
+# [Home](https://github.com/DrJDen31/ModuleWiki/wiki)
 
 # 1. Gameplay
 
