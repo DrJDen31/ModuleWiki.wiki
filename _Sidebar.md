@@ -110,6 +110,10 @@
 
 ### [3.1.0 Overview]()
 
+* [3.1.0.1 Character](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.0.1-Character)
+
+* [3.1.0.2 Hero](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.0.2-Hero)
+
 ## [3.2 Player Controller/State]()
 
 ## [3.3 Gameplay Ability System]()
