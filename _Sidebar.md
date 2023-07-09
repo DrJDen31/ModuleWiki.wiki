@@ -106,7 +106,7 @@
 
 ## [3.0 Implementation Table of Contents](https://github.com/DrJDen31/ModuleWiki/wiki/3.0-Implementation-Table-of-Contents)
 
-## [3.1 Character/Hero](https://github.com/DrJDen31/ModuleWiki/wiki/3.1-Character-vs-Hero)
+## [3.1 Character vs Hero](https://github.com/DrJDen31/ModuleWiki/wiki/3.1-Character-vs-Hero)
 
 ### [3.1.1 Character](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.1-Character)
 
@@ -114,7 +114,7 @@
 
 * [3.1.2.1 Blueprint Extension](https://github.com/DrJDen31/ModuleWiki/wiki/3.1.2.1-Blueprint-Extension)
 
-## [3.2 Player Controller/State](https://github.com/DrJDen31/ModuleWiki/wiki/3.2-Player-Controller-vs-State)
+## [3.2 Player Controller vs State](https://github.com/DrJDen31/ModuleWiki/wiki/3.2-Player-Controller-vs-State)
 
 ## [3.3 Gameplay Ability System](https://github.com/DrJDen31/ModuleWiki/wiki/3.3-Gameplay-Ability-System)
 
