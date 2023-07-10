@@ -92,11 +92,11 @@
 
 ## 1.5 Gamemodes
   
-### [1.5.0 Overview]()
+### [1.5.0 Overview](https://github.com/DrJDen31/ModuleWiki/wiki/1.5.0-Overview)
 
-### [1.5.1 Select vs Budget]()
+### [1.5.1 Select vs Budget](https://github.com/DrJDen31/ModuleWiki/wiki/1.5.1-Select-vs-Budget)
 
-### [1.5.2 TDM]()
+### [1.5.2 TDM](https://github.com/DrJDen31/ModuleWiki/wiki/1.5.2-TDM)
 
 ## 1.6 Maps
 
